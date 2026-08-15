@@ -23,11 +23,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # 사이트에 필요한 파일만 올린다 (manage.py, data.json은 제외).
+      # 사이트에 필요한 파일만 올린다 (README.md는 제외).
       - name: Assemble site
         run: |
           mkdir -p _site
-          cp index.html data.js _site/
+          cp index.html _site/
 
       # enablement: true — 저장소 설정에서 Pages를 미리 켜두지 않아도
       # 이 단계가 자동으로 활성화한다. (수동 설정 시 실패하는 문제 방지)
